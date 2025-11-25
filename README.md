@@ -3,5 +3,5 @@ This is to host files for the Crime Analysis project
 There are files for
 - Data Cleaning
 - EDA
-- Maps
+- File for Maps is to large to upload
 - Machine Learning
